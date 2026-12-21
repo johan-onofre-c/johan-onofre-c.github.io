@@ -6,9 +6,10 @@ lang: es
 
 website:
   site-url: https://johan-onofre-c.github.io
-  title: "Johan Onofre"
+  title: "Documentos de trabajo"
   description: "Sitio personal de Johan Abner Onofre Clemente — Economía aplicada, econometría y políticas públicas."
   navbar:
+    title: "Johan Onofre"
     background: "#1B365D"
     foreground: "#FFFFFF"
     left:
