@@ -9,7 +9,7 @@ title: "Investigación y documentos de trabajo"
 ::: {.paper-card}
 [Documento de trabajo preliminar · 20 de diciembre de 2026]{.badge-status}
 
-**Al borde de la línea: vulnerabilidad monetaria, estructura del consumo y exposición a choques inflacionarios de alimentos en Lima Metropolitana (2019–2026)**
+**[Al borde de la línea: vulnerabilidad monetaria, estructura del consumo y exposición a choques inflacionarios de alimentos en Lima Metropolitana (2019–2026)](files/articulo_vulnerabilidad_lima.pdf)**
 
 [Versión preliminar: 20 de diciembre de 2026 · Archivo PDF (22 págs.)]{.doc-meta}
 
