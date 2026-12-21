@@ -5,6 +5,7 @@ project:
 lang: es
 
 website:
+  site-url: https://johan-onofre-c.github.io
   title: "Johan Onofre"
   description: "Sitio personal de Johan Abner Onofre Clemente — Economía aplicada, econometría y políticas públicas."
   navbar:
@@ -30,3 +31,4 @@ format:
     css: styles.css
     toc: false
     link-external-newwindow: true
+    include-in-header: google-verify.html
