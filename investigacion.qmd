@@ -11,7 +11,7 @@ title: "Investigación y documentos de trabajo"
 
 **[Al borde de la línea: vulnerabilidad monetaria, estructura del consumo y exposición a choques inflacionarios de alimentos en Lima Metropolitana (2019–2026)](files/articulo_vulnerabilidad_lima.pdf)**
 
-[Versión preliminar: 20 de diciembre de 2026 · Archivo PDF (22 págs.)]{.doc-meta}
+[Versión preliminar: 20 de diciembre de 2026 · Archivo PDF (22 págs.) · DOI: [10.13140/RG.2.2.13792.93444](https://doi.org/10.13140/RG.2.2.13792.93444)]{.doc-meta}
 
 Utilizando microdatos de la ENAHO (2019 y 2025) y series empalmadas del IPC de BCRPData (2018–noviembre de 2026), el estudio estima índices FGT, tasas de inflación efectiva por quintil de gasto, una microsimulación estática de choques estilizados y calibrados a 2026, y determinantes de fragilidad en hogares no pobres. Los resultados muestran que el 52.3% de Lima vive en pobreza o vulnerabilidad ($<1.5z$), una brecha inflacionaria regresiva de +2.90 pp sobre el quintil más pobre y un impacto acotado entre 327 mil y 376 mil nuevos pobres bajo el vector de precios de 2026.
 
