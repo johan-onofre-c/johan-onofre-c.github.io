@@ -1,0 +1,18 @@
+---
+title: "Currículum Vitae"
+---
+
+### Formación académica
+- **Pregrado en Economía** — Facultad de Ciencias Económicas, Universidad Nacional Federico Villarreal (UNFV), Lima, Perú *(en curso)*.
+
+### Herramientas cuantitativas y software
+- **Econometría y análisis de datos:** R (`tidyverse`, `srvyr`, `fixest`, `modelsummary`, `ggplot2`), Python (`pandas`), Stata y EViews.
+- **Bases de datos y visualización:** Microdatos de encuestas de hogares (ENAHO – INEI), series macroeconómicas (BCRPData), Microsoft Excel y Power BI.
+- **Documentación científica:** Quarto, R Markdown, LaTeX / Overleaf (`booktabs`, `natbib`), Git y GitHub.
+
+### Áreas de interés
+Econometría · Economía del desarrollo · Economía pública · Presupuesto y costeo público · Evaluación de políticas públicas · Filosofía aplicada y ética.
+
+### Perfiles académicos y profesionales
+- [ResearchGate](https://www.researchgate.net/profile/Johan-Onofre-Clemente)
+- [LinkedIn](https://www.linkedin.com/in/johan-abner-onofre-clemente-5a58b9437/)

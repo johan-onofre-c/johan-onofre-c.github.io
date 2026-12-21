@@ -1,0 +1,25 @@
+---
+title: "Johan Abner Onofre Clemente"
+image: img/perfil.jpg
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 14em
+  links:
+    - text: ResearchGate
+      href: https://www.researchgate.net/profile/Johan-Onofre-Clemente
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/johan-abner-onofre-clemente-5a58b9437/
+---
+
+Estudiante de pregrado en Economía en la Facultad de Ciencias Económicas de la Universidad Nacional Federico Villarreal (UNFV), en Lima, Perú.
+
+Con orientación hacia la **investigación económica**, la **econometría aplicada** y el **desarrollo de estudios económicos**. En proceso de formación en herramientas cuantitativas y cualitativas para el análisis de datos, orientadas al presupuesto, el costeo público, la evaluación de fenómenos socioeconómicos y el diseño de **políticas públicas**.
+
+Los ejercicios aplicados emplean microdatos de encuestas de hogares (ENAHO – INEI) y series macroeconómicas del BCRP bajo flujos de investigación reproducibles en R y LaTeX. Este sitio reúne documentos de trabajo preliminares y ejercicios técnicos abiertos a revisión, comentarios y mejoras.
+
+### Disciplinas y líneas de interés
+- Econometría aplicada y análisis distributivo (pobreza urbana y vulnerabilidad monetaria).
+- Economía del desarrollo y economía pública (presupuesto, costeo y evaluación de políticas públicas).
+- Filosofía aplicada y ética.

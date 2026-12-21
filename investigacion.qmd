@@ -1,0 +1,19 @@
+---
+title: "Investigación y documentos de trabajo"
+---
+
+*Los documentos publicados en esta sección son proyectos personales de carácter preliminar, abiertos a comentarios y mejoras metodológicas. Los planteamientos, estimaciones y eventuales errores son de exclusiva responsabilidad del autor y no representan posición ni acreditación institucional.*
+
+## Documentos de trabajo preliminares
+
+::: {.paper-card}
+[Documento de trabajo preliminar · 20 de diciembre de 2026]{.badge-status}
+
+**Al borde de la línea: vulnerabilidad monetaria, estructura del consumo y exposición a choques inflacionarios de alimentos en Lima Metropolitana (2019–2026)**
+
+[Versión preliminar: 20 de diciembre de 2026 · Archivo PDF (22 págs.)]{.doc-meta}
+
+Utilizando microdatos de la ENAHO (2019 y 2025) y series empalmadas del IPC de BCRPData (2018–noviembre de 2026), el estudio estima índices FGT, tasas de inflación efectiva por quintil de gasto, una microsimulación estática de choques estilizados y calibrados a 2026, y determinantes de fragilidad en hogares no pobres. Los resultados muestran que el 52.3% de Lima vive en pobreza o vulnerabilidad ($<1.5z$), una brecha inflacionaria regresiva de +2.90 pp sobre el quintil más pobre y un impacto acotado entre 327 mil y 376 mil nuevos pobres bajo el vector de precios de 2026.
+
+[Descargar PDF (Dic. 2026)](files/articulo_vulnerabilidad_lima.pdf){.btn-link-doc}
+:::

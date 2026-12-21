@@ -1,0 +1,62 @@
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  color: #1F2937;
+  line-height: 1.65;
+}
+
+h1, h2, h3, .navbar {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+a {
+  color: #1B365D;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.paper-card {
+  border-left: 3px solid #1B365D;
+  padding: 0.4rem 0 0.4rem 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.badge-status {
+  display: inline-block;
+  font-family: sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #1B365D;
+  background-color: #E2E8F0;
+  padding: 0.15rem 0.55rem;
+  border-radius: 3px;
+  margin-bottom: 0.4rem;
+}
+
+.doc-meta {
+  font-family: sans-serif;
+  font-size: 0.86rem;
+  color: #4B5563;
+  margin-top: -0.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.btn-link-doc {
+  display: inline-block;
+  font-family: sans-serif;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.7rem;
+  margin-right: 0.4rem;
+  margin-top: 0.3rem;
+  border: 1px solid #1B365D;
+  border-radius: 3px;
+  color: #1B365D;
+}
+
+.btn-link-doc:hover {
+  background-color: #1B365D;
+  color: #FFFFFF;
+  text-decoration: none;
+}

@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+lang: es
+
+website:
+  title: "Johan Onofre"
+  description: "Sitio personal de Johan Abner Onofre Clemente — Economía aplicada, econometría y políticas públicas."
+  navbar:
+    background: "#1B365D"
+    foreground: "#FFFFFF"
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: investigacion.qmd
+        text: Investigación
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/johan-abner-onofre-clemente-5a58b9437/
+  page-footer:
+    left: "© 2026 Johan Abner Onofre Clemente"
+    right: "Construido con Quarto y publicado en GitHub Pages"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true

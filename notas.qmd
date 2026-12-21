@@ -1,0 +1,12 @@
+---
+title: "Notas y reseñas"
+---
+
+Espacio destinado a notas metodológicas breves, apuntes de econometría aplicada en R, comentarios de coyuntura y reseñas analíticas de lecturas económicas.
+
+---
+
+### 2026
+
+- **Próximamente:** *Cómo replicar exactamente las tasas oficiales de pobreza del INEI en R respetando el diseño muestral complejo de la ENAHO (`srvyr`).*
+- **Próximamente:** *Notas sobre aproximaciones de bienestar ante choques de precios: línea normativa frente a la deflación individual de Deaton (1989).*
